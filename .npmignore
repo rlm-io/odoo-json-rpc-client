@@ -1,0 +1,32 @@
+# Source files
+src/
+tsconfig.json
+
+# Docs
+docs/
+examples/
+
+# Tests
+*.test.ts
+*.spec.ts
+tests/
+
+# Coverage
+coverage/
+
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Git
+.git/
+.gitignore
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Jest config
+jest.config.js
